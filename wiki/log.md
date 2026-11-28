@@ -53,3 +53,28 @@ sources: ["[[raw/transcripts/wiki-workspace-request-2026-11-28]]"]
 - lint에서 발견한 SCHEMA 예제 링크를 실제 원문 경로로 수정한 뒤 재검증.
 - 수정 파일: `wiki/SCHEMA.md`, `wiki/log.md`. index 총수는 변경 없음.
 - 기존 note/와 작업 중 별도로 나타난 .obsidian/는 이 작업에서 수정하지 않음. 커밋·푸시하지 않음.
+
+## [2026-11-28] update | 승인된 스키마 개선 반영
+- 승인: 사용자 요청과 선택 답변 후 "응 반영해줘."로 제시한 작업 묶음 승인.
+- 근거: [[raw/transcripts/schema-review-decisions-2026-11-28]].
+- 기존 폴더 유지, entities/concepts 구분, 양쪽에 근거 기반 graph expansion 적용.
+- 링크 수 강제 폐지, 사실·해석·gap 구분, 작업 묶음 승인과 사람의 내용 검수 분리.
+- 지식·제작물 review_status 추가, 비식별 처리 후 승인·저장·봉인 절차 명문화.
+- SCHEMA를 단일 정책 기준으로 지정. 진입 파일·운영 가이드·스킬의 충돌 규칙 정리.
+- index는 문서당 한 항목, log는 전체 파일 append-only로 전환. 기존 log의 updated도 고정.
+- 기존 역사 기록에 남은 이전 규칙은 재작성하지 않으며 현재 정책은 SCHEMA를 따른다.
+- 수정: `wiki/SCHEMA.md`, `wiki/ops/templates/document-templates.md`, `wiki/ops/projects/wiki-workspace.md`, `wiki/index.md`, `.hermes.md`, `AGENTS.md`.
+- 추가만 수행: `wiki/log.md`.
+- 생성: `wiki/raw/transcripts/schema-review-decisions-2026-11-28.md`.
+- 스킬 수정: `~/.hermes/skills/research/llm-wiki/SKILL.md`, `~/.hermes/skills/research/llm-wiki/references/local-workspace.md`.
+- 기존 raw·폴더·Hermes 설정은 수정하지 않음. 커밋·푸시하지 않음.
+
+## [2026-11-28] lint | 신규 오류 0, 기존 미비 문서 1
+- Wiki Markdown 총 10개, index 항목 10개 중복·누락 없음. frontmatter가 있는 9개 속성·날짜·태그·링크 검사 통과.
+- 저장된 해시가 있는 raw 2개 본문 SHA-256 검사 통과. 이번 작업 전 raw 파일 바이트 모두 보존.
+- 기존 `raw/clip3_sample-meeting-log.md`에는 frontmatter가 없어 출처 메타데이터·수집 해시를 검증할 수 없음.
+  이번 승인 범위 밖 원문이므로 수정·추가 수집·승격하지 않았고 index에 처리 대기로만 표시함.
+- 현재 entity·concept·content 실문서는 없음. review_status와 graph 규칙은 SCHEMA와 양식에 반영했으며 실제 지식 내용 검수 완료를 뜻하지 않음.
+- Hermes context loader가 저장소 루트·Wiki·ops/projects에서 .hermes.md를 loaded로 확인.
+- 작업 중 `.obsidian/workspace.json`의 별도 변경이 관찰됨. 이 작업의 쓰기 대상이 아니며 수정·되돌리기 하지 않음.
+- 이 항목 추가 전 log 전체 내용이 기준 바이트와 동일함을 확인. 승인된 log 끝에만 이 항목을 추가.

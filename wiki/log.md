@@ -78,3 +78,19 @@ sources: ["[[raw/transcripts/wiki-workspace-request-2026-11-28]]"]
 - Hermes context loader가 저장소 루트·Wiki·ops/projects에서 .hermes.md를 loaded로 확인.
 - 작업 중 `.obsidian/workspace.json`의 별도 변경이 관찰됨. 이 작업의 쓰기 대상이 아니며 수정·되돌리기 하지 않음.
 - 이 항목 추가 전 log 전체 내용이 기준 바이트와 동일함을 확인. 승인된 log 끝에만 이 항목을 추가.
+
+## [2026-11-28] create | 회의록 요약 규칙 실습 초안
+- 사용자 확인: 원문은 `raw/sample-meeting-rule.md`, 유형은 SCHEMA에 맞는 concept. 승인된 묶음은 새 concept·index·log만 포함.
+- 생성: `concepts/meeting-summary-rule.md` (review_status: unreviewed). 원문 21·23·25행의 규칙과 27–31행의 미확정 사항을 분리해 기재.
+- 갱신: `index.md`에 누락됐던 기존 raw 항목 및 새 concept 항목을 각각 추가하고 실제 Markdown 총수 12로 조정.
+- 검증: index 문서별 한 항목·총수 일치, concept 출처 링크·graph 항목·미검수 상태 확인, git diff --check 통과.
+- 미해결: 기존 실습 원문의 captured 날짜는 자리표시자이고 SCHEMA 필수 출처 메타데이터·본문 해시가 없어 수집 경위와 무결성을 확정할 수 없음. 원문은 수정하지 않음.
+- SCHEMA·기존 entity·기존 raw는 수정하지 않음. 사람의 내용 검수 완료를 주장하지 않음.
+
+## [2026-11-28] create | 신입 구성원 교육 회의 요약 초안
+- 승인된 작업 묶음: `ops/projects/new-member-training-meeting.md` 생성, `index.md` 갱신, `log.md` 끝에 기록.
+- 원문: [[raw/clip3_sample-meeting-log]]. 결정·제안·담당별 실행 약속을 타임코드로 구분해 초안 작성.
+- 새 문서는 `status: draft`; 원문에서 회의 실제 날짜·완료 여부를 확인할 수 없어 추정하지 않음.
+- index에 새 문서 한 항목 추가, 전체 Markdown 13개와 색인 13개 일치·중복 없음. git diff --check 통과.
+- 기존 raw에는 frontmatter·수집 출처·해시가 없어 원문 무결성과 실제 회의 여부를 확인할 수 없음; 수정하지 않음.
+- 기존 SCHEMA·다른 노트·기존 log 기록은 변경하지 않음. 사람의 내용 검수는 미완료.

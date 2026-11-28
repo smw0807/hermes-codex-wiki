@@ -1,0 +1,46 @@
+---
+title: "Wiki 기본 작업공간 운영"
+type: "project"
+created: "2026-11-28"
+updated: "2026-11-28"
+tags: ["wiki", "project", "work-rule"]
+confidence: "medium"
+keywords: ["Hermes", "기본 작업공간", "재시작", "CLI"]
+sources: ["[[raw/transcripts/wiki-workspace-request-2026-11-28]]"]
+status: "active"
+---
+# Wiki 기본 작업공간 운영
+
+## 목표와 범위
+사용자 요청에 따라 지식·제작·운영 기록의 주요 공간을 `/Users/songminwoo/Desktop/git/hermes-codex-wiki/wiki`로 둔다.
+기존 note/ 및 다른 프로젝트를 자동으로 이동·수집하지 않는다. 커밋·푸시는 별도 요청 때만 수행한다.
+
+## 시작
+- 기본 진입: [[00_home/dashboard]] → [[index]].
+- 규칙: [[SCHEMA]], 이력: [[log]], 양식: [[ops/templates/document-templates]].
+- CLI 명시 실행: `hermes --in /Users/songminwoo/Desktop/git/hermes-codex-wiki/wiki`.
+- 전용 실행: `bash /Users/songminwoo/Desktop/git/hermes-codex-wiki/bin/hermes-wiki`.
+  이 실행기는 WIKI_PATH를 해당 경로로 export하고 저장소 상대 위치의 wiki를 연다.
+- 일반 `hermes` CLI는 실행한 폴더를 사용한다. 전역 terminal.cwd만으로 CLI가 자동 이동하지 않는다.
+
+## 연동 설정 목표
+- 현재 default 프로필에 `llm-wiki` 프로젝트를 등록하고 활성화한다.
+- 기본 terminal.cwd를 Wiki 절대 경로로 지정한다(주로 gateway/cron 기본값).
+- 기존 세션·다른 프로젝트의 명시적 workspace는 강제로 바꾸지 않는다.
+- 저장소 `.hermes.md`가 하위 경로의 Hermes 운영 규칙을 제공한다.
+- AGENTS.md는 다른 에이전트의 진입용이며 실제 규칙은 SCHEMA를 참조한다.
+- llm-wiki 스킬에는 이 프로필의 기본 경로와 사용자 폴더 구조를 기록한다.
+- 전역 메모리에는 기본 Wiki 위치만 짧게 남긴다. 작업 절차는 여기와 스킬에 둔다.
+- 실제 적용·검증 결과는 완료 후 log에 기록한다. 이 문서만으로 실행 완료를 주장하지 않는다.
+
+## 지속 운영
+1. 원문 보존 후 지식 질문과 운영 입력을 분리한다.
+2. 반복 가치·근거를 검토하여 지식/제작/프로젝트로 승격한다.
+3. 새 문서의 출처·키워드·confidence를 채우고 경로 링크를 검사한다.
+4. 실질적 결과만 기록하며 단순 대화·민감정보를 무조건 저장하지 않는다.
+5. 기존 문서 10개 이상 수정 또는 대량 수집 전에 범위를 확인한다.
+
+## 되돌리기
+이 설정 전 terminal.cwd는 `.`이고 활성 프로젝트는 `hermes-review`였다.
+필요 시 `hermes config set terminal.cwd .` 및 `hermes project use hermes-review`로 되돌릴 수 있다.
+Wiki와 프로젝트 삭제, 스킬·메모리의 포인터 제거는 별도 의사결정으로 수행한다.

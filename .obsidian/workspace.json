@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/raw/clip3_sample-meeting-log.md",
+                "file": "wiki/raw/assets/GEN-Tags.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "clip3_sample-meeting-log"
+              "title": "GEN-Tags"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "wiki/raw/clip3_sample-meeting-log.md",
+                "file": "wiki/raw/assets/GEN-Tags.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "wiki/raw/clip3_sample-meeting-log.md",
+                "file": "wiki/raw/assets/GEN-Tags.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "wiki/raw/clip3_sample-meeting-log.md",
+                "file": "wiki/raw/assets/GEN-Tags.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -185,23 +185,39 @@
       "daily-notes:오늘의 일일 노트 열기": false,
       "templates:템플릿 삽입": false,
       "command-palette:명령어 팔레트 열기": false,
-      "bases:새 베이스 생성하기": false
+      "bases:새 베이스 생성하기": false,
+      "templater-obsidian:Templater": false,
+      "iconic:Open rulebook": false
     }
   },
   "active": "d0526f4e129ee42f",
   "lastOpenFiles": [
+    "file:/Users/songminwoo/Downloads/SKILL.md",
+    "wiki/raw/assets/GEN-Tags.md",
+    "wiki/raw/assets/GEN-Summary.md",
+    "note/Asset/GEN-Summary.md",
+    "note/Asset/GEN-Tags.md",
+    "wiki/raw/assets/OKF 새 노트 만들기.md",
+    "wiki/ops/projects/wiki-workspace.md",
+    "wiki/raw/assets/Scripts/whisper_api.py",
+    "wiki/raw/assets/Scripts/synthesize_okf_sections.js",
+    "wiki/raw/assets/Scripts/secret.js",
+    "wiki/raw/assets/Scripts/desktop.ini",
+    "wiki/raw/assets/Scripts/create_okf_note.js",
+    "wiki/raw/assets/Scripts/cmd_exec.js",
+    "wiki/raw/assets/Scripts",
+    "wiki/raw/assets/README.md",
     "wiki/ops/projects/new-member-training-meeting.md",
+    "wiki/raw/clip3_sample-meeting-log.md",
     "wiki/concepts/meeting-summary-rule.md",
     "wiki/raw/sample-meeting-rule.md",
     "wiki/raw/transcripts/schema-review-decisions-2026-11-28.md",
     "wiki/raw/transcripts/wiki-workspace-request-2026-11-28.md",
-    "wiki/raw/clip3_sample-meeting-log.md",
     "note/참고파일/clip3_sample-meeting-log.md",
     "note/Clip_06_승인과_편의_설정.md",
     "wiki/00_home/dashboard.md",
     "wiki/SCHEMA.md",
     "wiki/log.md",
-    "wiki/ops/projects/wiki-workspace.md",
     "wiki/index.md"
   ]
 }
